@@ -1,0 +1,422 @@
+[
+  {
+    "ID": 1,
+    "CauHoi": "Luật hình sự, với tư cách là một ngành luật, là hệ thống các quy phạm pháp luật xác định hành vi nguy hiểm cho xã hội nào bị coi là tội phạm và quy định hình phạt cũng như các biện pháp hình sự phi hình phạt có thể áp dụng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo nội dung Chương I của giáo trình, luật hình sự không chỉ xác định những hành vi bị coi là tội phạm mà còn quy định hậu quả pháp lý hình sự có thể áp dụng đối với tội phạm đó. Hậu quả pháp lý này bao gồm hình phạt và các biện pháp hình sự không phải hình phạt. Vì vậy, đồng nhất luật hình sự với riêng các quy định về hình phạt là chưa đầy đủ."
+  },
+  {
+    "ID": 2,
+    "CauHoi": "Nội dung của ngành luật hình sự chỉ bao gồm các quy định về hình phạt, không bao gồm các biện pháp hình sự phi hình phạt.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Ngành luật hình sự quy định cả hình phạt và các biện pháp hình sự phi hình phạt. Giáo trình cho biết trong các Bộ luật Hình sự Việt Nam, những biện pháp phi hình phạt thường được thể hiện dưới dạng biện pháp tư pháp hoặc các biện pháp giám sát, giáo dục, hỗ trợ hay thay thế hình phạt. Do đó, hình phạt là biện pháp đặc trưng nhưng không phải là biện pháp hình sự duy nhất."
+  },
+  {
+    "ID": 3,
+    "CauHoi": "Hình phạt và biện pháp hình sự là hai khái niệm hoàn toàn đồng nhất.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Hình phạt chỉ là một loại biện pháp hình sự và là biện pháp cưỡng chế hình sự có tính đặc trưng, truyền thống. Khái niệm biện pháp hình sự rộng hơn, còn bao gồm các biện pháp không phải hình phạt. Điều 8 Bộ luật Hình sự sử dụng đặc điểm 'phải bị xử lý hình sự', chứ không giới hạn tội phạm ở đặc điểm phải chịu hình phạt."
+  },
+  {
+    "ID": 4,
+    "CauHoi": "Xu hướng phát triển hiện nay của luật hình sự là mở rộng các biện pháp hình sự phi hình phạt đồng thời hạn chế việc sử dụng hình phạt khi có thể.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giáo trình xác định xu hướng hiện đại là phát triển các biện pháp hình sự phi hình phạt và hạn chế hình phạt. Luật Tư pháp người chưa thành niên thể hiện rõ xu hướng này qua việc ưu tiên xử lý chuyển hướng và chỉ áp dụng hình phạt khi biện pháp xử lý chuyển hướng không bảo đảm hiệu quả giáo dục, phòng ngừa."
+  },
+  {
+    "ID": 5,
+    "CauHoi": "Tên gọi Criminal Law trong tiếng Anh nhấn mạnh đến tội phạm, còn Strafrecht trong tiếng Đức nhấn mạnh đến hình phạt.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo giáo trình, Criminal Law được hiểu là pháp luật hoặc ngành luật về tội phạm; trong khi Strafrecht được hiểu là pháp luật hoặc ngành luật về hình phạt. Hai cách gọi phản ánh hai nội dung trung tâm gắn với luật hình sự là tội phạm và biện pháp trách nhiệm hình sự."
+  },
+  {
+    "ID": 6,
+    "CauHoi": "Các quy định xác định tội phạm và hình phạt có thể được ban hành bằng bất kỳ văn bản quy phạm pháp luật nào của cơ quan hành pháp.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Do tính chất đặc biệt của việc xác định tội phạm và hình phạt, các nội dung này phải được quy định trong văn bản luật do Quốc hội ban hành. Nguyên tắc pháp chế đòi hỏi không được dùng văn bản dưới luật để tự đặt ra một tội phạm mới hoặc một hình phạt mới. Bộ luật Hình sự là căn cứ pháp lý trung tâm để xác định tội phạm và trách nhiệm hình sự."
+  },
+  {
+    "ID": 7,
+    "CauHoi": "Quan hệ pháp luật hình sự giữa Nhà nước và người phạm tội phát sinh khi có sự kiện tội phạm xảy ra.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giáo trình xác định đối tượng điều chỉnh trước hết của luật hình sự là quan hệ xã hội giữa Nhà nước và người phạm tội. Quan hệ đặc biệt này phát sinh khi một tội phạm được thực hiện. Trong quan hệ đó, Nhà nước có quyền và trách nhiệm xử lý theo pháp luật, còn người phạm tội phải chịu trách nhiệm hình sự nhưng đồng thời có quyền yêu cầu việc xử lý đúng pháp luật."
+  },
+  {
+    "ID": 8,
+    "CauHoi": "Trong quan hệ pháp luật hình sự, người phạm tội chỉ có nghĩa vụ chịu trách nhiệm hình sự mà không có bất kỳ quyền pháp lý nào.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Người phạm tội có nghĩa vụ chịu trách nhiệm hình sự, nhưng không vì vậy mà mất các quyền pháp lý. Họ có quyền yêu cầu Nhà nước chỉ truy cứu trách nhiệm hình sự, định tội và áp dụng hình phạt đúng căn cứ, đúng giới hạn do pháp luật quy định. Đây là biểu hiện của nguyên tắc pháp chế và bảo đảm quyền con người trong lĩnh vực hình sự."
+  },
+  {
+    "ID": 9,
+    "CauHoi": "Việc Bộ luật Hình sự quy định trách nhiệm hình sự của pháp nhân thương mại đã làm mở rộng phạm vi đối tượng điều chỉnh của luật hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Ngoài quan hệ giữa Nhà nước với cá nhân phạm tội, luật hình sự hiện hành còn điều chỉnh quan hệ giữa Nhà nước và pháp nhân thương mại phải chịu trách nhiệm hình sự. Điều 2 và các điều 75, 76 Bộ luật Hình sự quy định cơ sở, điều kiện và phạm vi trách nhiệm hình sự của pháp nhân thương mại. Vì vậy, phạm vi chủ thể và đối tượng điều chỉnh đã được mở rộng."
+  },
+  {
+    "ID": 10,
+    "CauHoi": "Quan hệ sở hữu và quan hệ vợ chồng là đối tượng điều chỉnh trực tiếp của ngành luật hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quan hệ sở hữu chủ yếu do luật dân sự điều chỉnh, còn quan hệ vợ chồng chủ yếu do pháp luật hôn nhân và gia đình điều chỉnh. Luật hình sự không trực tiếp tổ chức, xác lập những quan hệ xã hội này. Tuy nhiên, khi chúng bị xâm hại ở mức độ nguy hiểm đáng kể, chúng có thể trở thành đối tượng được luật hình sự bảo vệ."
+  },
+  {
+    "ID": 11,
+    "CauHoi": "Một quan hệ xã hội do ngành luật khác điều chỉnh vẫn có thể đồng thời là đối tượng được luật hình sự bảo vệ.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Đối tượng điều chỉnh và đối tượng bảo vệ của luật hình sự không đồng nhất. Luật hình sự chủ yếu điều chỉnh quan hệ giữa Nhà nước với người phạm tội hoặc pháp nhân thương mại phạm tội, nhưng bảo vệ nhiều quan hệ xã hội được các ngành luật khác điều chỉnh. Khi hành vi xâm hại đạt mức độ tội phạm, luật hình sự can thiệp để bảo vệ các quan hệ đó."
+  },
+  {
+    "ID": 12,
+    "CauHoi": "Quy phạm pháp luật hình sự trực tiếp điều chỉnh mọi xử sự hằng ngày của con người theo cách giống hoàn toàn với quy phạm pháp luật dân sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Quy phạm hình sự chủ yếu điều chỉnh quan hệ phát sinh sau khi có sự kiện tội phạm giữa Nhà nước với chủ thể phải chịu trách nhiệm hình sự. Tuy vậy, bằng việc xác định hành vi nào là tội phạm, quy phạm hình sự gián tiếp định hướng hành vi hằng ngày của con người theo hướng không thực hiện hành vi bị cấm. Cách tác động này không hoàn toàn giống với cơ chế điều chỉnh trực tiếp của nhiều ngành luật khác."
+  },
+  {
+    "ID": 13,
+    "CauHoi": "Việc xác định một hành vi là tội phạm tạo ra tác động cấm đoán gián tiếp đối với mọi người trong xã hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khi Bộ luật Hình sự mô tả một hành vi là tội phạm và gắn hành vi đó với hậu quả pháp lý hình sự, pháp luật gián tiếp yêu cầu mọi người không thực hiện hành vi ấy. Vì vậy, quy phạm hình sự có thể được xem là quy phạm cấm đoán xét theo tác động định hướng xử sự, mặc dù phương pháp điều chỉnh đặc trưng vẫn là mệnh lệnh - phục tùng."
+  },
+  {
+    "ID": 14,
+    "CauHoi": "Luật hình sự chỉ có quy phạm cấm đoán và tuyệt đối không có quy phạm mang tính cho phép.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bên cạnh các quy phạm có tác động cấm đoán, luật hình sự còn có quy phạm cho phép trong những trường hợp nhất định. Ví dụ, pháp luật cho phép gây thiệt hại cần thiết trong phòng vệ chính đáng nếu đáp ứng đầy đủ điều kiện luật định. Các quy phạm cho phép góp phần bảo đảm tính đầy đủ và cân bằng của hệ thống pháp luật hình sự."
+  },
+  {
+    "ID": 15,
+    "CauHoi": "Phương pháp điều chỉnh đặc trưng của ngành luật hình sự là phương pháp mệnh lệnh - phục tùng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Trong quan hệ pháp luật hình sự, Nhà nước có quyền buộc chủ thể phạm tội phải chịu trách nhiệm hình sự theo quy định của pháp luật. Chủ thể phạm tội có nghĩa vụ chấp hành và việc chấp hành được bảo đảm bằng quyền lực cưỡng chế của Nhà nước. Vì vậy, phương pháp mệnh lệnh - phục tùng là phương pháp điều chỉnh đặc trưng."
+  },
+  {
+    "ID": 16,
+    "CauHoi": "Cách thức tác động đặc trưng của quy phạm pháp luật hình sự đối với chủ thể phải chịu trách nhiệm hình sự là bắt buộc.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khi đủ căn cứ trách nhiệm hình sự, cá nhân hoặc pháp nhân thương mại phải thực hiện nghĩa vụ pháp lý do Nhà nước áp đặt theo luật. Nghĩa vụ này không phụ thuộc vào việc chủ thể có tự nguyện chấp nhận hay không. Do đó, bắt buộc là cách thức tác động đặc trưng gắn với phương pháp mệnh lệnh - phục tùng."
+  },
+  {
+    "ID": 17,
+    "CauHoi": "Cấm đoán và cho phép là hai cách thức tác động đặc trưng nhất của phương pháp điều chỉnh luật hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giáo trình thừa nhận luật hình sự có tác động cấm đoán và trong một số trường hợp có tác động cho phép. Tuy nhiên, hai cách thức này không phải đặc trưng cốt lõi của phương pháp điều chỉnh luật hình sự. Cách thức đặc trưng là bắt buộc, tương ứng với phương pháp mệnh lệnh - phục tùng."
+  },
+  {
+    "ID": 18,
+    "CauHoi": "Phần chung của luật hình sự gồm các quy định chung về tội phạm, trách nhiệm hình sự, hình phạt và biện pháp hình sự; còn phần các tội phạm gồm các quy định về tội phạm cụ thể và khung hình phạt tương ứng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Các quy định chung tạo nền tảng để hiểu và áp dụng mọi điều luật về tội phạm cụ thể, như tuổi chịu trách nhiệm hình sự, lỗi, các giai đoạn phạm tội và căn cứ quyết định hình phạt. Phần các tội phạm mô tả từng tội danh và chế tài tương ứng. Hai phần phải được kết hợp khi xác định trách nhiệm hình sự."
+  },
+  {
+    "ID": 19,
+    "CauHoi": "Mỗi điều luật quy định một tội phạm cụ thể tự nó luôn tạo thành một quy phạm pháp luật hình sự hoàn chỉnh.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Một điều luật về tội phạm cụ thể thường chỉ thể hiện phần cơ bản của quy phạm, gồm mô tả hành vi và khung hình phạt. Muốn xác định đầy đủ trách nhiệm hình sự còn phải kết hợp với các quy định chung về tuổi, năng lực trách nhiệm hình sự, lỗi, chuẩn bị phạm tội, phạm tội chưa đạt và các vấn đề liên quan. Vì vậy, điều luật cụ thể không phải lúc nào cũng tự tạo thành quy phạm hoàn chỉnh."
+  },
+  {
+    "ID": 20,
+    "CauHoi": "Để giải thích đầy đủ dấu hiệu 'người nào' trong một điều luật về tội phạm cụ thể, có thể phải viện dẫn quy định về tuổi chịu trách nhiệm hình sự và tình trạng không có năng lực trách nhiệm hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Dấu hiệu 'người nào' không có nghĩa là mọi cá nhân đều đương nhiên trở thành chủ thể của tội phạm. Cần đối chiếu Điều 12 Bộ luật Hình sự về tuổi chịu trách nhiệm hình sự và Điều 21 về tình trạng không có năng lực trách nhiệm hình sự. Chỉ chủ thể đáp ứng điều kiện luật định mới có thể phải chịu trách nhiệm hình sự."
+  },
+  {
+    "ID": 21,
+    "CauHoi": "Một quy phạm pháp luật hình sự về tội phạm cụ thể phải có nội dung mô tả tội phạm và nội dung xác định chế tài có thể áp dụng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Hai nội dung cốt lõi của quy phạm hình sự là xác định hành vi nào cấu thành tội phạm và xác định hậu quả pháp lý hình sự có thể áp dụng. Giáo trình gọi đó là bộ phận mô tả tội phạm và bộ phận xác định khung hình phạt hoặc chế tài. Thiếu một trong hai nội dung này thì quy phạm chưa thể hiện đầy đủ chức năng định tội và quy định trách nhiệm."
+  },
+  {
+    "ID": 22,
+    "CauHoi": "Giới nghiên cứu hoàn toàn thống nhất rằng mọi quy phạm pháp luật hình sự đều có đúng ba bộ phận là giả định, quy định và chế tài.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giáo trình nêu rõ có nhiều quan điểm khác nhau về cấu trúc quy phạm pháp luật nói chung và quy phạm hình sự nói riêng. Có quan điểm ba bộ phận, nhưng cũng có quan điểm hai bộ phận. Điều chắc chắn được nhấn mạnh là quy phạm hình sự phải thể hiện nội dung mô tả tội phạm và nội dung chế tài."
+  },
+  {
+    "ID": 23,
+    "CauHoi": "Bộ phận mô tả tội phạm có thể bao gồm phần mô tả chủ thể, các điều kiện khác và phần mô tả hành vi phạm tội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Một tội phạm có thể đòi hỏi chủ thể nhất định, điều kiện thực tế nhất định và một hành vi cụ thể. Chẳng hạn, tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng đòi hỏi chủ thể nhìn thấy người khác đang nguy hiểm, có điều kiện cứu giúp nhưng không cứu giúp và dẫn đến hậu quả luật định. Vì vậy, bộ phận mô tả tội phạm không chỉ có riêng hành vi."
+  },
+  {
+    "ID": 24,
+    "CauHoi": "Trong quy phạm về tội không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng, yêu cầu 'phải cứu giúp' có thể được hiểu là phần quy định ẩn.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều luật trực tiếp mô tả hành vi không cứu giúp trong khi có điều kiện cứu giúp và hậu quả chết người. Từ cấu trúc 'nếu - thì - nếu làm khác thì chịu hậu quả', nghĩa vụ phải cứu giúp không nhất thiết được viết thành một câu mệnh lệnh riêng nhưng được suy ra từ nội dung điều luật. Giáo trình gọi đây là phần quy định ẩn."
+  },
+  {
+    "ID": 25,
+    "CauHoi": "Luật hình sự có ba chức năng cơ bản là chống và phòng ngừa tội phạm, bảo vệ và giáo dục.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giáo trình xác định luật hình sự là phương tiện chống và phòng ngừa tội phạm, bảo vệ các quan hệ xã hội quan trọng và giáo dục ý thức tuân thủ pháp luật. Ba chức năng có nội dung riêng nhưng hỗ trợ lẫn nhau. Điều 1 và Điều 31 Bộ luật Hình sự thể hiện rõ các chức năng này."
+  },
+  {
+    "ID": 26,
+    "CauHoi": "Các chức năng chống tội phạm, phòng ngừa, bảo vệ và giáo dục của luật hình sự tồn tại hoàn toàn độc lập, không tác động lẫn nhau.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Các chức năng có quan hệ biện chứng. Xử lý tội phạm đúng pháp luật vừa trực tiếp chống tội phạm, vừa răn đe và phòng ngừa; tác dụng giáo dục góp phần hạn chế tái phạm; phòng ngừa có hiệu quả lại bảo vệ tốt hơn các quan hệ xã hội. Do đó, không thể tách rời tuyệt đối các chức năng."
+  },
+  {
+    "ID": 27,
+    "CauHoi": "Chống tội phạm là hoạt động trực diện với tội phạm, bao gồm phát hiện, điều tra, truy tố và xét xử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Theo giáo trình, chống tội phạm hướng trực tiếp vào việc phát hiện và xử lý hành vi phạm tội đã xảy ra. Các hoạt động điển hình gồm phát hiện, điều tra, truy tố và xét xử. Chúng được thực hiện trên cơ sở pháp luật hình sự và pháp luật tố tụng hình sự."
+  },
+  {
+    "ID": 28,
+    "CauHoi": "Phòng ngừa tội phạm chỉ được tiến hành sau khi tội phạm đã xảy ra.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Mục tiêu của phòng ngừa là ngăn không để tội phạm xảy ra hoặc hạn chế nguy cơ tái phạm. Hoạt động này có thể được tiến hành trước, trong và sau quá trình xử lý một vụ án, thông qua việc loại trừ nguyên nhân, điều kiện phạm tội, giáo dục và quản lý xã hội. Vì vậy, phòng ngừa không chỉ là hoạt động hậu kiểm."
+  },
+  {
+    "ID": 29,
+    "CauHoi": "Hoạt động chống tội phạm có hiệu quả cũng có thể được coi là một hình thức phòng ngừa tội phạm đặc biệt.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Việc phát hiện và xử lý kịp thời, công minh có tác dụng răn đe người đã phạm tội và những người khác. Kết quả chống tội phạm còn giúp nhận diện nguyên nhân, điều kiện phạm tội để định hướng biện pháp phòng ngừa. Vì vậy, chống tội phạm hiệu quả đồng thời tạo ra hiệu ứng phòng ngừa."
+  },
+  {
+    "ID": 30,
+    "CauHoi": "Để thực hiện tốt chức năng chống và phòng ngừa tội phạm, luật hình sự phải được hoàn thiện phù hợp với sự thay đổi của tình hình tội phạm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tình hình tội phạm và phương thức phạm tội có thể thay đổi theo điều kiện kinh tế, xã hội và công nghệ. Nếu pháp luật không kịp thời điều chỉnh, có thể xuất hiện hành vi nguy hiểm đáng kể nhưng chưa được xử lý phù hợp hoặc chế tài không còn hiệu quả. Do đó, việc hoàn thiện luật phải theo sát yêu cầu đấu tranh phòng, chống tội phạm."
+  },
+  {
+    "ID": 31,
+    "CauHoi": "Chức năng bảo vệ của Bộ luật Hình sự chỉ nhằm bảo vệ lợi ích của Nhà nước, không bảo vệ quyền con người, quyền công dân và lợi ích hợp pháp của tổ chức.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 1 Bộ luật Hình sự quy định nhiệm vụ bảo vệ chủ quyền quốc gia, an ninh đất nước, chế độ xã hội chủ nghĩa, quyền con người, quyền công dân, quyền bình đẳng giữa các dân tộc, lợi ích của Nhà nước và tổ chức, trật tự pháp luật. Phạm vi bảo vệ vì vậy rất rộng, không giới hạn ở lợi ích của Nhà nước."
+  },
+  {
+    "ID": 32,
+    "CauHoi": "Việc xác định đầy đủ và kịp thời các hành vi nguy hiểm đáng kể để quy định thành tội phạm là điều kiện thực hiện chức năng bảo vệ của luật hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Muốn bảo vệ hiệu quả các quan hệ xã hội, luật hình sự phải nhận diện đúng những hành vi xâm hại có mức độ nguy hiểm cần xử lý hình sự. Nếu bỏ sót hành vi nguy hiểm đáng kể, đối tượng bảo vệ có thể không được bảo vệ đầy đủ. Ngược lại, hình sự hóa hành vi không đáng kể cũng trái yêu cầu hợp lý và nhân đạo."
+  },
+  {
+    "ID": 33,
+    "CauHoi": "Chức năng giáo dục của luật hình sự chỉ hướng đến người đã bị kết án, không hướng đến những người khác và pháp nhân thương mại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 31 Bộ luật Hình sự xác định hình phạt vừa giáo dục người, pháp nhân thương mại phạm tội, vừa giáo dục người và pháp nhân thương mại khác tôn trọng pháp luật. Tác dụng giáo dục chung tạo ý thức tuân thủ và tham gia phòng, chống tội phạm trong toàn xã hội. Vì vậy, phạm vi giáo dục không chỉ giới hạn ở người bị kết án."
+  },
+  {
+    "ID": 34,
+    "CauHoi": "Mục đích duy nhất của hình phạt là trừng trị chủ thể phạm tội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 31 Bộ luật Hình sự quy định hình phạt không chỉ nhằm trừng trị mà còn giáo dục chủ thể phạm tội tuân theo pháp luật, ngăn ngừa họ phạm tội mới, đồng thời giáo dục các chủ thể khác. Vì vậy, trừng trị là một mục đích nhưng không phải mục đích duy nhất."
+  },
+  {
+    "ID": 35,
+    "CauHoi": "Mọi công dân có nghĩa vụ tích cực tham gia phòng, chống tội phạm.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 4 Bộ luật Hình sự quy định rõ nghĩa vụ này. Phòng, chống tội phạm không chỉ là trách nhiệm của cơ quan Công an, Viện kiểm sát, Tòa án mà còn cần sự tham gia của cá nhân, cơ quan và tổ chức trong xã hội."
+  },
+  {
+    "ID": 36,
+    "CauHoi": "Cơ quan, tổ chức không có trách nhiệm loại trừ nguyên nhân và điều kiện gây ra tội phạm trong phạm vi quản lý của mình.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 4 Bộ luật Hình sự yêu cầu cơ quan, tổ chức giáo dục người thuộc quyền quản lý nâng cao cảnh giác, ý thức tuân thủ pháp luật và kịp thời có biện pháp loại trừ nguyên nhân, điều kiện gây ra tội phạm. Đây là trách nhiệm phòng ngừa tội phạm ngay trong từng môi trường quản lý."
+  },
+  {
+    "ID": 37,
+    "CauHoi": "Theo cách tiếp cận của giáo trình, sáu nguyên tắc của luật hình sự gồm pháp chế, bình đẳng trước pháp luật, nhân đạo, hành vi, có lỗi và phân hóa trách nhiệm hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Giáo trình lựa chọn hệ thống sáu nguyên tắc nêu trên để phân tích. Trong khoa học pháp lý có thể tồn tại những cách phân loại khác nhau, nhưng trong phạm vi tài liệu đính kèm, đây là sáu nguyên tắc được tác giả xác định."
+  },
+  {
+    "ID": 38,
+    "CauHoi": "Cả sáu nguyên tắc được giáo trình nêu đều là nguyên tắc chỉ riêng luật hình sự mới có.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Giáo trình phân biệt nguyên tắc chung của hệ thống pháp luật và nguyên tắc đặc thù của luật hình sự. Pháp chế, bình đẳng và nhân đạo có tính chất chung; trong khi nguyên tắc hành vi, có lỗi và phân hóa trách nhiệm hình sự thể hiện tính đặc thù rõ hơn của lĩnh vực hình sự."
+  },
+  {
+    "ID": 39,
+    "CauHoi": "Nguyên tắc pháp chế đòi hỏi tội phạm, hình phạt và căn cứ áp dụng trách nhiệm hình sự phải được quy định cụ thể trong luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nguyên tắc pháp chế yêu cầu cả hoạt động lập pháp và áp dụng pháp luật đều phải dựa trên quy định của Bộ luật Hình sự. Không được kết tội về hành vi chưa được luật quy định là tội phạm, cũng không được tuyên loại hình phạt hoặc mức hình phạt vượt ngoài giới hạn luật định."
+  },
+  {
+    "ID": 40,
+    "CauHoi": "Có thể áp dụng tương tự một điều luật hình sự để kết tội đối với hành vi chưa được Bộ luật Hình sự quy định nhưng có tính chất gần giống hành vi đã được quy định.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nguyên tắc 'không có tội nếu không có luật' loại trừ việc áp dụng tương tự để buộc tội. Điều 2 và Điều 8 Bộ luật Hình sự yêu cầu hành vi bị truy cứu phải là hành vi đã được Bộ luật Hình sự quy định là tội phạm. Sự giống nhau về tính chất không thể thay thế căn cứ pháp luật cụ thể."
+  },
+  {
+    "ID": 41,
+    "CauHoi": "Một điều luật đặt ra tội phạm mới hoặc hình phạt nặng hơn có thể được áp dụng hồi tố để xử lý hành vi xảy ra trước khi điều luật có hiệu lực.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 7 Bộ luật Hình sự không cho phép áp dụng hồi tố đối với quy định đặt ra tội phạm mới, hình phạt nặng hơn hoặc bất lợi hơn cho người phạm tội. Nguyên tắc chung là áp dụng điều luật có hiệu lực tại thời điểm hành vi được thực hiện. Chỉ những quy định có lợi mới có thể được áp dụng đối với hành vi xảy ra trước khi quy định có hiệu lực theo điều kiện luật định."
+  },
+  {
+    "ID": 42,
+    "CauHoi": "Nguyên tắc Nullum crimen sine lege có nghĩa là không có tội nếu không có luật quy định.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Nguyên tắc này là biểu hiện đặc thù của pháp chế trong luật hình sự. Một người chỉ có thể bị kết tội khi hành vi của họ phù hợp với một tội danh đã được luật quy định tại thời điểm có liên quan. Nguyên tắc bảo đảm tính dự báo và ngăn việc kết tội tùy tiện."
+  },
+  {
+    "ID": 43,
+    "CauHoi": "Điều 2 Bộ luật Hình sự chỉ quy định cơ sở trách nhiệm hình sự đối với cá nhân, không quy định đối với pháp nhân thương mại.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 1 Điều 2 quy định cơ sở trách nhiệm hình sự đối với người phạm tội. Khoản 2 Điều 2 đồng thời quy định chỉ pháp nhân thương mại phạm một tội thuộc phạm vi Điều 76 mới phải chịu trách nhiệm hình sự. Vì vậy, Điều 2 bao quát cả hai loại chủ thể."
+  },
+  {
+    "ID": 44,
+    "CauHoi": "Khi pháp nhân thương mại phải chịu trách nhiệm hình sự thì cá nhân có liên quan đương nhiên được miễn trách nhiệm hình sự.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 75 Bộ luật Hình sự quy định trách nhiệm hình sự của pháp nhân thương mại không loại trừ trách nhiệm hình sự của cá nhân. Nếu cá nhân có đủ dấu hiệu cấu thành tội phạm và đủ điều kiện chịu trách nhiệm hình sự thì vẫn có thể bị xử lý độc lập với pháp nhân."
+  },
+  {
+    "ID": 45,
+    "CauHoi": "Nguyên tắc bình đẳng trước pháp luật yêu cầu mọi người phạm tội được xử lý không phân biệt giới tính, dân tộc, tín ngưỡng, tôn giáo, thành phần và địa vị xã hội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 1 Điều 3 Bộ luật Hình sự quy định trực tiếp nội dung này. Bình đẳng có nghĩa việc truy cứu và xử lý phải dựa trên hành vi phạm tội, lỗi, mức độ nguy hiểm và các căn cứ pháp luật, không được dựa trên định kiến hoặc sự thiên vị về địa vị hay đặc điểm xã hội."
+  },
+  {
+    "ID": 46,
+    "CauHoi": "Nguyên tắc bình đẳng trước pháp luật cấm tuyệt đối việc pháp luật quy định chủ thể đặc biệt hoặc xem xét những đặc điểm nhân thân có liên quan khi quyết định hình phạt.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Bình đẳng không có nghĩa mọi trường hợp phải được xử lý giống hệt nhau bất chấp khác biệt pháp lý. Luật có thể quy định chủ thể đặc biệt của một tội phạm hoặc xem xét đặc điểm nhân thân là tình tiết tăng nặng, giảm nhẹ khi các đặc điểm đó có ý nghĩa pháp lý khách quan. Điều bị cấm là phân biệt đối xử tùy tiện hoặc xử lý theo định kiến."
+  },
+  {
+    "ID": 47,
+    "CauHoi": "Mọi pháp nhân thương mại phạm tội đều bình đẳng trước pháp luật, không phân biệt hình thức sở hữu và thành phần kinh tế.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điểm b khoản 2 Điều 3 Bộ luật Hình sự khẳng định nguyên tắc này. Pháp nhân thuộc hình thức sở hữu hoặc thành phần kinh tế khác nhau đều phải được đánh giá theo cùng căn cứ pháp luật về hành vi, điều kiện chịu trách nhiệm hình sự và hậu quả pháp lý."
+  },
+  {
+    "ID": 48,
+    "CauHoi": "Nguyên tắc nhân đạo đòi hỏi luật hình sự phải loại bỏ hoàn toàn mọi hình phạt vì mọi hình phạt đều trái với nhân đạo.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Nhân đạo không đồng nghĩa với việc không xử lý người phạm tội. Luật hình sự vẫn sử dụng hình phạt để bảo vệ xã hội và phòng ngừa tội phạm, nhưng yêu cầu hình phạt có căn cứ, tương xứng, không nhằm gây đau đớn thể xác hoặc xúc phạm nhân phẩm và phải tạo khả năng giáo dục, cải tạo, tái hòa nhập."
+  },
+  {
+    "ID": 49,
+    "CauHoi": "Hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, do Tòa án quyết định áp dụng đối với người hoặc pháp nhân thương mại phạm tội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 30 Bộ luật Hình sự định nghĩa hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, được quy định trong Bộ luật và do Tòa án quyết định. Hình phạt tước bỏ hoặc hạn chế quyền, lợi ích của chủ thể phạm tội theo phạm vi luật định."
+  },
+  {
+    "ID": 50,
+    "CauHoi": "Người chưa đủ 18 tuổi tại thời điểm phạm tội vẫn có thể bị áp dụng hình phạt tử hình nếu thực hiện tội phạm đặc biệt nghiêm trọng.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 40 Bộ luật Hình sự không cho phép áp dụng tử hình đối với người dưới 18 tuổi khi phạm tội. Điều 12 Luật Tư pháp người chưa thành niên còn quy định không xử phạt tù chung thân hoặc tử hình đối với người chưa thành niên phạm tội. Mức độ nghiêm trọng của tội phạm không làm mất đi giới hạn nhân đạo này."
+  },
+  {
+    "ID": 51,
+    "CauHoi": "Theo Bộ luật Hình sự hiện hành, không thi hành án tử hình đối với phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi, người đủ 75 tuổi trở lên và người mắc bệnh ung thư giai đoạn cuối.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 3 Điều 40 Bộ luật Hình sự, đã được sửa đổi năm 2025, quy định các trường hợp không thi hành án tử hình nêu trên. Khi thuộc trường hợp này, hình phạt tử hình được chuyển thành tù chung thân theo khoản 4 Điều 40."
+  },
+  {
+    "ID": 52,
+    "CauHoi": "Hệ thống hình phạt được xây dựng nhằm gây đau đớn về thể xác và xúc phạm danh dự, nhân phẩm của người phạm tội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Theo nguyên tắc nhân đạo được giáo trình phân tích, hình phạt không được định hướng vào việc gây đau đớn thể xác hoặc hạ nhục con người. Mục đích của hình phạt còn bao gồm giáo dục, ngăn ngừa tái phạm và phòng ngừa chung. Việc tước hoặc hạn chế quyền phải nằm trong giới hạn cần thiết, hợp pháp và tương xứng."
+  },
+  {
+    "ID": 53,
+    "CauHoi": "Nguyên tắc hành vi cho phép truy cứu trách nhiệm hình sự một người chỉ vì họ có tư tưởng nguy hiểm, dù chưa có hành vi thỏa mãn dấu hiệu tội phạm.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Luật hình sự không truy cứu trách nhiệm hình sự đối với tư tưởng thuần túy. Điều 8 Bộ luật Hình sự xác định tội phạm phải là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật. Chỉ khi tư tưởng được biểu hiện thành hành vi đáp ứng đầy đủ dấu hiệu pháp lý của tội phạm thì mới có thể đặt ra trách nhiệm hình sự."
+  },
+  {
+    "ID": 54,
+    "CauHoi": "Việc Điều 8 Bộ luật Hình sự xác định tội phạm là một hành vi nguy hiểm cho xã hội thể hiện nguyên tắc hành vi.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Tội phạm phải được biểu hiện ra bên ngoài bằng hành vi của cá nhân hoặc pháp nhân thương mại. Quy định này ngăn việc hình sự hóa suy nghĩ, quan điểm hoặc trạng thái nội tâm chưa được thể hiện bằng hành vi có đủ dấu hiệu tội phạm."
+  },
+  {
+    "ID": 55,
+    "CauHoi": "Nguyên tắc có lỗi không cho phép truy cứu trách nhiệm hình sự chỉ dựa vào hậu quả khách quan mà không xem xét trạng thái lỗi của chủ thể.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 8 Bộ luật Hình sự yêu cầu hành vi phạm tội phải được thực hiện cố ý hoặc vô ý. Việc chỉ nhìn vào thiệt hại đã xảy ra mà bỏ qua khả năng nhận thức, điều khiển hành vi và thái độ tâm lý của chủ thể là truy tội khách quan, trái nguyên tắc có lỗi."
+  },
+  {
+    "ID": 56,
+    "CauHoi": "Người thực hiện hành vi nguy hiểm cho xã hội trong khi mắc bệnh làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi thì không phải chịu trách nhiệm hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 21 Bộ luật Hình sự quy định người đang mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức hoặc điều khiển hành vi thì không phải chịu trách nhiệm hình sự. Trường hợp này không có đầy đủ năng lực trách nhiệm hình sự, nên không thể quy lỗi hình sự như đối với người có khả năng nhận thức và điều khiển hành vi."
+  },
+  {
+    "ID": 57,
+    "CauHoi": "Mọi hành vi gây thiệt hại cho xã hội đều là tội phạm, kể cả khi người thực hiện hoàn toàn không có lỗi.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Thiệt hại khách quan không phải điều kiện duy nhất để xác định tội phạm. Hành vi phải được thực hiện có lỗi, do chủ thể có năng lực trách nhiệm hình sự và thỏa mãn các dấu hiệu của tội phạm được luật quy định. Hành vi gây thiệt hại nhưng không có lỗi có thể không phải là tội phạm."
+  },
+  {
+    "ID": 58,
+    "CauHoi": "Phân hóa trách nhiệm hình sự trong xây dựng pháp luật là cơ sở để cá thể hóa trách nhiệm hình sự khi áp dụng pháp luật.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Pháp luật phải tạo ra các mức độ và phương án xử lý khác nhau theo tính chất tội phạm, vai trò, lỗi và đặc điểm chủ thể. Trên cơ sở đó, Tòa án mới có thể lựa chọn trách nhiệm và hình phạt phù hợp đối với từng trường hợp cụ thể. Vì vậy, phân hóa trong luật và cá thể hóa trong áp dụng là hai mặt liên hệ chặt chẽ."
+  },
+  {
+    "ID": 59,
+    "CauHoi": "Phân loại tội phạm, đa dạng hóa hệ thống hình phạt và chia chế tài của một tội thành nhiều khung hình phạt là những biểu hiện của phân hóa trách nhiệm hình sự.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Các kỹ thuật này tạo ra những cấp độ trách nhiệm khác nhau tương ứng với mức độ nguy hiểm và tình tiết của hành vi. Nhờ đó, pháp luật tránh áp dụng một hậu quả pháp lý giống nhau cho mọi trường hợp và tạo cơ sở cho việc quyết định hình phạt công bằng, tương xứng."
+  },
+  {
+    "ID": 60,
+    "CauHoi": "Cá thể hóa hình phạt đòi hỏi mọi người cùng phạm một tội danh phải bị tuyên cùng một mức hình phạt, không phụ thuộc vai trò, nhân thân và hoàn cảnh phạm tội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Cá thể hóa hình phạt yêu cầu xem xét tính chất, mức độ nguy hiểm của hành vi, vai trò của từng người, nhân thân và các tình tiết tăng nặng, giảm nhẹ. Điều 50 Bộ luật Hình sự quy định các căn cứ này khi quyết định hình phạt. Do đó, cùng một tội danh không đồng nghĩa với cùng một mức hình phạt trong mọi trường hợp."
+  },
+  {
+    "ID": 61,
+    "CauHoi": "Điều 3 Bộ luật Hình sự thể hiện phân hóa trách nhiệm hình sự thông qua việc xác định nhóm cần nghiêm trị và nhóm được hưởng chính sách khoan hồng.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 3 yêu cầu nghiêm trị người chủ mưu, cầm đầu, côn đồ, tái phạm nguy hiểm, lợi dụng chức vụ hoặc dùng thủ đoạn xảo quyệt và các trường hợp nghiêm trọng khác. Đồng thời, luật khoan hồng với người tự thú, thành khẩn, hợp tác, ăn năn, tự nguyện sửa chữa hoặc bồi thường thiệt hại. Đây là biểu hiện trực tiếp của phân hóa trách nhiệm hình sự."
+  },
+  {
+    "ID": 62,
+    "CauHoi": "Chính sách khoan hồng trong Điều 3 Bộ luật Hình sự chỉ áp dụng cho cá nhân, không áp dụng cho pháp nhân thương mại phạm tội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 3 có chính sách khoan hồng đối với pháp nhân thương mại tích cực hợp tác, tự nguyện sửa chữa, bồi thường thiệt hại, chủ động ngăn chặn hoặc khắc phục hậu quả. Vì vậy, nguyên tắc phân hóa và nhân đạo cũng được áp dụng đối với pháp nhân thương mại."
+  },
+  {
+    "ID": 63,
+    "CauHoi": "Việc giải quyết vụ án và áp dụng biện pháp đối với người chưa thành niên phải tuân theo Luật Tư pháp người chưa thành niên và các luật có liên quan trong phạm vi không trái với Luật này.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 2 Luật Tư pháp người chưa thành niên quy định việc tiếp nhận, giải quyết nguồn tin, khởi tố, giải quyết vụ án, xử lý chuyển hướng, thi hành án phạt tù và tái hòa nhập được áp dụng theo Luật này cùng Bộ luật Hình sự, Bộ luật Tố tụng hình sự, Luật Thi hành án hình sự và luật khác không trái với Luật này. Luật chuyên biệt được ưu tiên đối với nội dung đặc thù về người chưa thành niên."
+  },
+  {
+    "ID": 64,
+    "CauHoi": "Người chưa thành niên phạm tội theo Luật Tư pháp người chưa thành niên là người thực hiện tội phạm trong độ tuổi từ đủ 14 tuổi đến dưới 18 tuổi.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 3 Luật Tư pháp người chưa thành niên xác định rõ giới hạn độ tuổi này. Người dưới 14 tuổi không thuộc khái niệm người chưa thành niên phạm tội theo Luật; người đã đủ 18 tuổi tại thời điểm phạm tội được xử lý theo chế độ áp dụng đối với người thành niên."
+  },
+  {
+    "ID": 65,
+    "CauHoi": "Đối với người chưa thành niên, cứ có đủ dấu hiệu tội phạm thì việc truy cứu trách nhiệm hình sự luôn phải được ưu tiên trước mọi biện pháp giáo dục khác.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Điều 5 Luật Tư pháp người chưa thành niên quy định việc truy cứu trách nhiệm hình sự chỉ được đặt ra trong trường hợp cần thiết và chủ yếu nhằm giáo dục, giúp đỡ người chưa thành niên sửa chữa sai lầm, phát triển lành mạnh. Luật đồng thời ưu tiên xử lý chuyển hướng. Vì vậy, truy cứu và áp dụng hình phạt không phải lựa chọn tự động đầu tiên."
+  },
+  {
+    "ID": 66,
+    "CauHoi": "Biện pháp xử lý chuyển hướng được ưu tiên xem xét đối với người chưa thành niên phạm tội trong các giai đoạn điều tra, truy tố và xét xử.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Khoản 1 Điều 11 Luật Tư pháp người chưa thành niên quy định việc ưu tiên áp dụng xử lý chuyển hướng trong cả ba giai đoạn. Tuy nhiên, việc áp dụng phải đáp ứng đúng trường hợp, điều kiện luật định và phù hợp với lợi ích của người chưa thành niên cũng như cộng đồng."
+  },
+  {
+    "ID": 67,
+    "CauHoi": "Biện pháp xử lý chuyển hướng vẫn có thể được áp dụng nếu tại thời điểm cơ quan có thẩm quyền xem xét, người phạm tội đã đủ 18 tuổi.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 5 Điều 35 Luật Tư pháp người chưa thành niên quy định không áp dụng biện pháp xử lý chuyển hướng nếu tại thời điểm xem xét người phạm tội đã đủ 18 tuổi. Vì vậy, tuổi tại thời điểm xem xét là một điều kiện giới hạn riêng của cơ chế xử lý chuyển hướng."
+  },
+  {
+    "ID": 68,
+    "CauHoi": "Theo pháp luật hiện hành, giáo dục tại xã, phường, đặc khu là một trong mười hai biện pháp xử lý chuyển hướng đối với người chưa thành niên phạm tội.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 36 Luật Tư pháp người chưa thành niên liệt kê 12 biện pháp xử lý chuyển hướng, trong đó có giáo dục tại xã, phường, đặc khu. Cụm từ 'xã, phường, đặc khu' phản ánh nội dung đã được cập nhật theo Luật sửa đổi, bổ sung năm 2025; ngoài ra còn có khiển trách, xin lỗi bị hại, bồi thường, quản thúc tại gia đình, các biện pháp hạn chế, học tập, điều trị, phục vụ cộng đồng và giáo dục tại trường giáo dưỡng."
+  },
+  {
+    "ID": 69,
+    "CauHoi": "Đối với mỗi tội phạm, người chưa thành niên chỉ có thể bị áp dụng một trong bốn hình phạt: cảnh cáo, phạt tiền, cải tạo không giam giữ hoặc tù có thời hạn; không áp dụng tù chung thân và tử hình.",
+    "DapAnDung": "Đúng",
+    "GiaiThich": "Điều 115 Luật Tư pháp người chưa thành niên quy định bốn hình phạt áp dụng đối với người chưa thành niên. Khoản 3 Điều 12 của Luật loại trừ tù chung thân và tử hình. Đây là biểu hiện cụ thể của nguyên tắc nhân đạo, giáo dục và phân hóa trách nhiệm hình sự theo độ tuổi."
+  },
+  {
+    "ID": 70,
+    "CauHoi": "Tù có thời hạn là hình phạt phải được ưu tiên áp dụng đầu tiên đối với người chưa thành niên phạm tội.",
+    "DapAnDung": "Sai",
+    "GiaiThich": "Khoản 2 Điều 12 Luật Tư pháp người chưa thành niên yêu cầu trước hết xem xét hiệu quả của xử lý chuyển hướng và ưu tiên các hình phạt nhẹ hơn như cảnh cáo, phạt tiền, cải tạo không giam giữ hoặc tù cho hưởng án treo. Khoản 4 Điều 12 chỉ cho phép áp dụng tù có thời hạn khi các hình phạt và biện pháp khác không có tác dụng răn đe, phòng ngừa. Vì vậy, tù có thời hạn là biện pháp sau cùng, không phải lựa chọn ưu tiên đầu tiên."
+  }
+]
